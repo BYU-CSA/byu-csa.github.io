@@ -518,6 +518,7 @@ src/layouts/BaseLayout.astro   Shared page wrapper: SEO tags, header, footer, se
 src/components/                Header, footer, cards, icons
 src/pages/                     One file per page; folder names become web addresses
 astro.config.mjs               Astro settings
+AGENTS.md                      Instructions for AI coding assistants (CLAUDE.md points to it)
 ```
 
 Icons: brand icons from [Simple Icons](https://simpleicons.org) (CC0), others from
