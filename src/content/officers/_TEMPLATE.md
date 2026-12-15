@@ -10,6 +10,7 @@
 
 name: "Full Name"
 role: "Role"
+team: "Outreach"                      # leave out for the presidency; must match a team in OFFICER_TEAMS (src/config.ts)
 order: 5                              # position on the page; lower numbers first (president = 1)
 major: "Information Systems, 2028"    # optional
 

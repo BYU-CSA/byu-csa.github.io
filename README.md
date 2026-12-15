@@ -57,7 +57,6 @@ also prints the ones left in `src/config.ts`.
 
 - [x] Delete or replace the sample files (their names start with `sample-` or contain `-sample-`)
   in `src/content/events/`, `src/content/blog/` and `src/content/officers/`
-- [ ] Answer "How do I become an officer?" in `src/content/pages/faq.md`
 - [ ] Optional: change the colors in `src/styles/theme.css`
 
 **GitHub settings:**
@@ -289,7 +288,7 @@ One file per officer in `src/content/officers/`.
 ---
 name: "Jane Doe"
 role: "President"
-order: 1                     # lower numbers show first
+order: 1                     # lower numbers show first within a team
 major: "Information Systems, 2028"
 email: "jane@example.com"    # optional; only add what the officer wants public
 linkedin: "https://www.linkedin.com/in/janedoe/"   # optional
@@ -300,9 +299,12 @@ photo: "./photos/jane-doe.jpg"                     # optional
 One or two sentences about Jane.
 ```
 
-2. **Photo (optional):** put a square photo in `src/content/officers/photos/` and set `photo:`.
+2. **Team:** add `team: "Outreach"` (or another team) to put the officer under that team's heading.
+   The teams and their order are `OFFICER_TEAMS` at the bottom of `src/config.ts`. Officers with no `team` are the presidency, shown first with large cards and bios;
+   everyone else gets a compact card with name and role.
+3. **Photo (optional):** put a square photo in `src/content/officers/photos/` and set `photo:`.
    The site shrinks and crops it automatically. Without a photo, the officer's initials show instead.
-3. When an officer leaves, delete their file.
+4. When an officer leaves, delete their file.
 
 Ask each officer before posting their photo, email or other details.
 
