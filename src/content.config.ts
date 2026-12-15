@@ -55,7 +55,9 @@ const officers = defineCollection({
     z.object({
       name: z.string(),
       role: z.string(),
-      /** Lower numbers show first (president = 1). */
+      /** Group on the Officers page; must match a name in OFFICER_TEAMS in src/config.ts. Leave out for the presidency. */
+      team: z.string().optional(),
+      /** Lower numbers show first within a team (president = 1). */
       order: z.number().default(99),
       major: z.string().optional(),
       email: z.email().optional(),

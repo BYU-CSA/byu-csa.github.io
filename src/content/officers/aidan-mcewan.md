@@ -1,7 +1,7 @@
 ---
 name: "Aidan McEwan"
 role: "Treasurer"
-order: 3
+order: 4
 ---
 
 Manages the club's budget and funding.

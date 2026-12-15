@@ -129,3 +129,17 @@ export const NAV = [
   // Only shown when showCheckups is true.
   { label: "Checkups", href: "/checkups/", checkups: true },
 ].filter((item) => SITE.showCheckups || !item.checkups);
+
+/**
+ * Officer teams, in the order they appear on the Officers page.
+ * Each officer file picks one with `team: "..."` (spelled exactly as here).
+ * Officers with no `team` go in the first one. The first team gets large
+ * cards with bios; the rest get compact cards (name and role).
+ */
+export const OFFICER_TEAMS = [
+  "Presidency",
+  "Cyber Kickstart",
+  "Defensive Security Emphasis",
+  "Offensive Security Emphasis",
+  "Outreach",
+];
